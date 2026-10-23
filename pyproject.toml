@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bookmark-search"
+version = "0.1.0"
+description = "Bookmark manager with full-text search: save web pages, tag them, and search their content"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+bookmark-search = "bookmark_search.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bookmark_search*"]
